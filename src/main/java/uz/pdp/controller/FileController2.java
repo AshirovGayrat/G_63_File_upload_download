@@ -49,7 +49,7 @@ public class FileController2 {
         uploads.setOriginalFileName(originalFilename);
         uploads.setGeneratedName(newName);
         uploads.setSize( file.getSize() );
-        uploads.setMimeType( file.getContentType() ); //
+        uploads.setMimeType( file.getContentType() );
 
         uploadsDao.save(uploads);
 
